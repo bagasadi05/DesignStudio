@@ -1,0 +1,65 @@
+{
+  "$schema": "design-studio-tokens/v1",
+  "brand": "MIS Al-Irsyad Kota Madiun",
+  "canvas": {
+    "defaultWidth": 1080,
+    "defaultHeight": 1350,
+    "safeMarginPx": 56,
+    "zones1080x1350": {
+      "header": { "y": 0, "height": 136, "locked": true },
+      "hero": { "y": 136, "height": 264 },
+      "body": { "y": 400, "height": 770 },
+      "footer": { "y": 1170, "height": 180, "locked": true }
+    }
+  },
+  "immutableData": {
+    "schoolName": "MIS AL-IRSYAD KOTA MADIUN",
+    "website": "mialirsyadkotamadiun.sch.id",
+    "socialHandle": "@mialirsyad_madiun",
+    "socialPlatforms": ["instagram", "youtube", "tiktok"],
+    "motto": "MENJULANG TINGGI, MENGUKIR PRESTASI",
+    "logos": {
+      "adiwiyata": "assets/logo-adiwiyata.png",
+      "alIrsyadColor": "assets/logo-al-irsyad-color.png",
+      "alIrsyadMono": "assets/logo-al-irsyad-mono.png",
+      "minHeightPx": 68
+    }
+  },
+  "palettes": {
+    "hijau-islami": {
+      "primary": "#0c6b47",
+      "dark": "#063d28",
+      "accent": "#facc15",
+      "surface": "#faf6ee",
+      "footerBg": "#075236"
+    },
+    "biru-sekolah": {
+      "primary": "#1558b0",
+      "dark": "#093170",
+      "accent": "#facc15",
+      "surface": "#ffffff",
+      "footerBg": "#0b3c82"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "display": "Poppins",
+      "body": "Plus Jakarta Sans",
+      "script": "Dancing Script",
+      "editorial": "Fraunces",
+      "athletic": "Barlow Condensed",
+      "arabic": "Amiri"
+    },
+    "minSizesPx": {
+      "mainTitle": 72,
+      "subtitle": 32,
+      "body": 20,
+      "caption": 16
+    }
+  },
+  "radiiPx": {
+    "card": 26,
+    "pill": 999,
+    "badge": 12
+  }
+}

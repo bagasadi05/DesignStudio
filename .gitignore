@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.log
+
+# Abaikan proyek percobaan lokal & file hasil export/history,
+# tetapi tetap simpan Brand Kit, logo resmi, latar template, & design tokens!
+projects/*
+!projects/_brand-kits/
+projects/_brand-kits/**/exports/

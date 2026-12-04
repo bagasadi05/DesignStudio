@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "studio": {
+      "command": "node",
+      "args": [
+        "C:/Users/yuiop/Projects/gemini-design-studio/dist/mcp/server.js",
+        "--data_dir=C:/Users/yuiop/Projects/gemini-design-studio/projects"
+      ],
+      "env": {
+        "DESIGN_STUDIO_APP_HTML": "C:/Users/yuiop/Projects/gemini-design-studio/dist/ui/app.html"
+      }
+    }
+  }
+}

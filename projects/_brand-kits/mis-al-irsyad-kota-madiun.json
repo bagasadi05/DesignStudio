@@ -1,0 +1,25 @@
+{
+  "id": "mis-al-irsyad-kota-madiun",
+  "name": "MIS Al-Irsyad Kota Madiun",
+  "tagline": "MENJULANG TINGGI, MENGUKIR PRESTASI",
+  "website": "mialirsyadkotamadiun.sch.id",
+  "socials": [
+    "@mialirsyad_madiun (Instagram, YouTube, TikTok)"
+  ],
+  "logoPath": "C:\\Users\\yuiop\\Projects\\gemini-design-studio\\projects\\_brand-kits\\assets\\logo-al-irsyad-color.png",
+  "colors": {
+    "primary": "#075e3c",
+    "secondary": "#0c4696",
+    "accent": "#facc15",
+    "surface": "#ffffff",
+    "textLight": "#ffffff",
+    "textDark": "#063826"
+  },
+  "fonts": {
+    "heading": "Poppins",
+    "body": "Plus Jakarta Sans",
+    "arabic": "Amiri"
+  },
+  "notes": "{\"logos\":{\"alIrsyadColor\":\"C:\\\\Users\\\\yuiop\\\\Projects\\\\gemini-design-studio\\\\projects\\\\_brand-kits\\\\assets\\\\logo-al-irsyad-color.png\",\"alIrsyadMono\":\"C:\\\\Users\\\\yuiop\\\\Projects\\\\gemini-design-studio\\\\projects\\\\_brand-kits\\\\assets\\\\logo-al-irsyad-mono.png\",\"adiwiyata\":\"C:\\\\Users\\\\yuiop\\\\Projects\\\\gemini-design-studio\\\\projects\\\\_brand-kits\\\\assets\\\\logo-adiwiyata.png\"},\"mandatoryRules\":[\"RULE 1 (LOGO BESAR): Logo Al-Irsyad & Adiwiyata wajib berukuran BESAR (tinggi 68-84px pada kanvas 1080px) di tengah atas agar jelas terlihat. Jika latar gelap/berwarna, bungkus dalam pil putih bersih (rounded 18px) dengan shadow lembut.\",\"RULE 2 (SIGNATURE FOOTER BAR): Media sosial & website di bawah WAJIB memiliki shape/background sendiri (pil kapsul penuh border-radius:999px warna solid tema + border putih tebal 2.5-3px) — JANGAN PERNAH polos menimpa background. Isi: ikon globe + mialirsyadkotamadiun.sch.id | @mialirsyad_madiun + ikon IG, YouTube, TikTok.\",\"RULE 3 (STYLE DNA): Ikuti gaya portfolio sekolah (dinamis, kontras tinggi, perpaduan Display ExtraBold + aksen Script elegan, pita/highlight kuning cerah untuk info penting & motto, serta depth elemen foreground/background).\"],\"referencesDir\":\"C:\\\\Users\\\\yuiop\\\\Projects\\\\gemini-design-studio\\\\projects\\\\_brand-kits\\\\references\"}",
+  "updatedAt": "2026-12-04T13:39:25.243Z"
+}

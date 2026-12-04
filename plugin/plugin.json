@@ -1,0 +1,5 @@
+{
+  "name": "design-studio",
+  "version": "0.2.0",
+  "description": "HTML/CSS Design Studio (tiruan Claude Design) yang ditenagai langsung oleh Antigravity — kanvas multi-artboard di Side Pane, Layer Tree, Properties Inspector, Code, Tweaks, Visual QA Playwright, dan Export PNG/PDF tanpa API key."
+}
