@@ -13,11 +13,12 @@ Gunakan **CSS Grid dengan baris tetap** (`grid-template-rows`) atau zona terukur
 - **Zona 3 — Konten Utama (`y: 400–1170px`)**: Jadwal, kartu prestasi, atau foto kegiatan + kutipan/motivasi.
 - **Zona 4 — Footer (`y: 1170–1350px`, `data-locked="true"`)**: Pita Motto kuning `#facc15` + Signature Footer Bar kapsul solid + border putih tebal `3px`.
 
-## 3. Data Tetap (DILARANG BERUBAH — `data-locked="true"`)
+## 3. Data Tetap & Aturan Wajib (DILARANG BERUBAH — `data-locked="true"`)
 - **Nama Sekolah**: `MIS AL-IRSYAD KOTA MADIUN`
 - **Website**: `mialirsyadkotamadiun.sch.id`
 - **Media Sosial**: `@mialirsyad_madiun` (ikon Instagram, YouTube, TikTok)
 - **Motto**: `MENJULANG TINGGI, MENGUKIR PRESTASI`
+- **Standar Busana Karakter**: Setiap ilustrasi orang/siswa/guru — **perempuan WAJIB berhijab & berlengan panjang**, **laki-laki WAJIB berlengan panjang** (tidak pernah lengan pendek).
 - **Token Lengkap**: [design-tokens.json](file:///C:/Users/yuiop/Projects/gemini-design-studio/projects/_brand-kits/design-tokens.json)
 
 ## 4. 5 Template Resmi (Siap Pakai via `create_from_template`)

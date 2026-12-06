@@ -784,7 +784,14 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
       }
       const store = new ProjectStore(DATA_DIR, String(args.project));
       await store.init();
-      const extraAssets = tpl.id === 'congrats-prestasi' ? ['bg-congrats-blue.jpg'] : [];
+      const TEMPLATE_ASSETS: Record<string, string[]> = {
+        'jadwal-asesmen': ['el-megaphone-3d.png'],
+        'pengumuman-ujian-motivasi': ['el-megaphone-3d.png', 'el-study-books-3d.png'],
+        'congrats-prestasi': ['bg-congrats-blue.jpg'],
+        'hari-besar-bingkai-emas': ['bg-hari-besar-green.jpg'],
+        'agenda-lomba-hijau-putih': ['bg-agenda-silk-white.jpg'],
+      };
+      const extraAssets = TEMPLATE_ASSETS[tpl.id] || [];
       await ensureBrandLogosInProject(store, extraAssets);
 
       let html = tpl.html;

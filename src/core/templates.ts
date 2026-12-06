@@ -80,18 +80,41 @@ export const SCHOOL_TEMPLATES: SchoolTemplate[] = [
     }
     .grid-bg {
       position: absolute; inset: 0; opacity: 0.14; pointer-events: none; z-index: 0;
-      background-image: linear-gradient(rgba(255,255,255,0.25) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.25) 1px, transparent 1px);
+      background-image: linear-gradient(rgba(255,255,255,0.28) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.28) 1px, transparent 1px);
       background-size: 90px 90px;
     }
+    .hang-rope {
+      position: absolute; top: 0; height: 210px; width: 6px; z-index: 1; pointer-events: none;
+      background: repeating-linear-gradient(180deg, var(--theme-accent) 0 12px, transparent 12px 20px);
+    }
+    .hang-rope.left { left: 195px; }
+    .hang-rope.right { right: 195px; }
+    .side-dot {
+      position: absolute; width: 32px; height: 32px; border-radius: 50%;
+      background: var(--theme-accent); border: 4px solid var(--theme-dark);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.24); z-index: 1; pointer-events: none;
+    }
+    .side-dot.d1 { left: 18px; top: 240px; }
+    .side-dot.d2 { right: 18px; top: 310px; }
+    .side-dot.d3 { left: 18px; top: 820px; }
     .content { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 100%; }
     .board {
       position: relative; width: 100%; background: #ffffff; border-radius: 34px;
-      padding: 40px 44px 36px; box-shadow: 0 24px 56px rgba(0,0,0,0.32);
-      display: flex; flex-direction: column; gap: 22px; margin-top: 10px;
+      padding: 40px 44px 36px; box-shadow: 0 26px 58px rgba(0,0,0,0.34);
+      display: flex; flex-direction: column; gap: 20px; margin-top: 10px;
     }
-    .clip { position: absolute; top: -22px; width: 64px; height: 34px; background: #1e293b; border-radius: 10px 10px 4px 4px; border-top: 6px solid var(--theme-accent); }
-    .clip.left { left: 100px; }
-    .clip.right { right: 100px; }
+    .clip {
+      position: absolute; top: -24px; width: 68px; height: 38px; background: #1e293b;
+      border-radius: 12px 12px 6px 6px; border-top: 7px solid var(--theme-accent);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+    }
+    .clip.left { left: 98px; }
+    .clip.right { right: 98px; }
+    .megaphone-3d {
+      position: absolute; right: -34px; bottom: -26px; width: 250px; height: auto;
+      z-index: 5; pointer-events: none;
+      filter: drop-shadow(0 18px 24px rgba(9, 49, 112, 0.42));
+    }
     .board-title-row { display: flex; align-items: baseline; justify-content: center; gap: 14px; }
     .title-bold { font-family: 'Poppins', sans-serif; font-size: 74px; font-weight: 800; color: var(--theme-dark); line-height: 1; margin: 0; letter-spacing: 0.02em; }
     .title-script { font-family: 'Great Vibes', cursive; font-size: 86px; color: var(--theme-primary); line-height: 0.9; margin: 0; }
@@ -119,11 +142,17 @@ export const SCHOOL_TEMPLATES: SchoolTemplate[] = [
 <body>
   <div class="artboard" data-node-id="root">
     <div class="grid-bg" aria-hidden="true"></div>
+    <div class="hang-rope left" aria-hidden="true"></div>
+    <div class="hang-rope right" aria-hidden="true"></div>
+    <div class="side-dot d1" aria-hidden="true"></div>
+    <div class="side-dot d2" aria-hidden="true"></div>
+    <div class="side-dot d3" aria-hidden="true"></div>
     <div class="content" data-node-id="main-column">
       ${renderLogoPillHtml('brand-logos')}
       <div class="board" data-node-id="main-board">
         <div class="clip left" aria-hidden="true"></div>
         <div class="clip right" aria-hidden="true"></div>
+        <img class="megaphone-3d" data-node-id="megaphone-3d" src="../assets/el-megaphone-3d.png" alt="Megafon" />
         <div class="board-title-row" data-node-id="hero-title-row">
           <h1 class="title-bold" data-node-id="title-bold">JADWAL</h1>
           <span class="title-script" data-node-id="title-script">Asesmen</span>
@@ -208,19 +237,36 @@ export const SCHOOL_TEMPLATES: SchoolTemplate[] = [
       padding: 32px 62px 30px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden;
     }
     .content { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 100%; }
-    .hero { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+    .hero { position: relative; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; width: 100%; }
+    .hero-mega {
+      position: absolute; left: 10px; top: -18px; width: 142px; height: auto;
+      transform: scaleX(-1) rotate(-8deg); z-index: 4;
+      filter: drop-shadow(0 12px 18px rgba(0,0,0,0.28));
+    }
     .ribbon-top { background: var(--theme-accent); color: var(--theme-dark); padding: 8px 34px; border-radius: 14px; font-family: 'Poppins', sans-serif; font-size: 30px; font-weight: 800; box-shadow: 0 8px 20px rgba(0,0,0,0.2); }
-    .hero-title { margin: 0; font-family: 'Poppins', sans-serif; font-size: 56px; font-weight: 800; color: #ffffff; text-shadow: 0 6px 18px rgba(0,0,0,0.35); line-height: 1.12; }
-    .year-pill { background: #ffffff; color: var(--theme-dark); padding: 8px 34px; border-radius: 999px; font-family: 'Poppins', sans-serif; font-size: 26px; font-weight: 800; }
+    .hero-title {
+      margin: 0; font-family: 'Poppins', sans-serif; font-size: 56px; font-weight: 800; color: #ffffff;
+      -webkit-text-stroke: 2.5px var(--theme-dark); paint-order: stroke fill;
+      text-shadow: 0 6px 0 var(--theme-dark), 0 12px 24px rgba(0,0,0,0.32); line-height: 1.14;
+    }
+    .year-pill { background: #ffffff; color: var(--theme-dark); padding: 8px 34px; border-radius: 999px; font-family: 'Poppins', sans-serif; font-size: 26px; font-weight: 800; box-shadow: 0 6px 16px rgba(0,0,0,0.16); }
     .motiv-wrap { display: flex; flex-direction: column; align-items: center; gap: 8px; width: 88%; }
     .motiv-label { background: var(--theme-accent); color: var(--theme-dark); padding: 6px 26px; border-radius: 10px; font-family: 'Poppins', sans-serif; font-size: 22px; font-weight: 800; }
-    .quote-bubble { background: #ffffff; border: 3px dashed var(--theme-primary); border-radius: 26px; padding: 16px 32px; text-align: center; color: var(--theme-dark); font-size: 21px; font-weight: 700; line-height: 1.38; width: 100%; }
+    .quote-bubble { background: #ffffff; border: 3px dashed var(--theme-primary); border-radius: 26px; padding: 16px 32px; text-align: center; color: var(--theme-dark); font-size: 21px; font-weight: 700; line-height: 1.38; width: 100%; box-shadow: 0 10px 22px rgba(0,0,0,0.16); }
     .body-row { display: flex; flex-direction: row; gap: 26px; width: 100%; align-items: stretch; }
     .left-callout {
-      flex: 0.85; background: rgba(255,255,255,0.12); border: 2px solid rgba(255,255,255,0.3); border-radius: 28px;
-      padding: 28px; display: flex; flex-direction: column; justify-content: flex-end; gap: 16px;
+      flex: 0.88; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 12px 4px 0;
     }
-    .speech-bubble { background: #ffffff; border: 4px solid var(--theme-primary); border-radius: 26px; padding: 22px 24px; color: var(--theme-dark); font-family: 'Poppins', sans-serif; font-size: 26px; font-weight: 800; text-align: center; line-height: 1.3; box-shadow: 0 12px 24px rgba(0,0,0,0.2); }
+    .speech-bubble {
+      position: relative; background: #ffffff; border: 4px solid var(--theme-primary); border-radius: 28px;
+      padding: 22px 24px; color: var(--theme-dark); font-family: 'Poppins', sans-serif; font-size: 25px; font-weight: 800;
+      text-align: center; line-height: 1.3; box-shadow: 0 14px 28px rgba(0,0,0,0.22);
+    }
+    .study-3d {
+      width: 340px; height: auto; display: block; margin-top: 4px;
+      filter: drop-shadow(0 20px 26px rgba(5, 22, 58, 0.45));
+    }
     .right-col { flex: 1.15; display: flex; flex-direction: column; gap: 18px; }
     .sched-card { background: #ffffff; border: 4px solid var(--theme-primary); border-radius: 28px; padding: 22px 26px; display: flex; flex-direction: column; gap: 12px; color: var(--theme-dark); box-shadow: 0 16px 34px rgba(0,0,0,0.22); }
     .sched-head { background: var(--theme-accent); color: var(--theme-dark); padding: 10px 20px; border-radius: 16px; font-family: 'Poppins', sans-serif; font-size: 22px; font-weight: 800; text-align: center; }
@@ -238,6 +284,7 @@ export const SCHOOL_TEMPLATES: SchoolTemplate[] = [
     <div class="content" data-node-id="main-column">
       ${renderLogoPillHtml('brand-logos')}
       <section class="hero" data-node-id="hero-column">
+        <img class="hero-mega" data-node-id="hero-megaphone" src="../assets/el-megaphone-3d.png" alt="Megafon" />
         <div class="ribbon-top" data-node-id="eyebrow">SELAMAT MELAKSANAKAN</div>
         <h1 class="hero-title" data-node-id="main-title">ASESMEN AKHIR SEMESTER (ASAS)</h1>
         <div class="year-pill" data-node-id="year-pill">Tahun Ajaran 2026/2027</div>
@@ -250,8 +297,8 @@ export const SCHOOL_TEMPLATES: SchoolTemplate[] = [
 
       <section class="body-row" data-node-id="body-row">
         <div class="left-callout" data-node-id="hero-visual-slot">
-          <div style="text-align:center;color:rgba(255,255,255,0.75);font-size:18px;font-weight:700;padding:40px 10px;">(Sisipkan ilustrasi guru / siswa dari tab Assets)</div>
           <div class="speech-bubble" data-node-id="speech-bubble">Ananda pasti bisa, kerjakan dengan tenang dan teliti ya!</div>
+          <img class="study-3d" data-node-id="study-props-3d" src="../assets/el-study-books-3d.png" alt="Buku dan Toga 3D" />
         </div>
         <div class="right-col" data-node-id="right-column">
           <div class="sched-card" data-node-id="schedule-card">
@@ -519,17 +566,31 @@ export const SCHOOL_TEMPLATES: SchoolTemplate[] = [
       background: radial-gradient(circle at 50% 18%, #a6d67a 0%, var(--theme-primary) 42%, var(--theme-dark) 100%);
       padding: 34px 56px 32px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; color: #ffffff;
     }
+    .bg-art {
+      position: absolute; inset: 0; width: 1080px; height: 1350px;
+      object-fit: cover; object-position: center; pointer-events: none; z-index: 0;
+    }
     .content { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 100%; }
     .gallery-row { display: flex; align-items: center; justify-content: center; gap: 22px; width: 100%; }
     .gold-frame {
-      background: #e5e7eb; border: 12px solid var(--theme-accent);
-      box-shadow: inset 0 0 0 3px #fef08a, 0 18px 34px rgba(0,0,0,0.34);
-      display: flex; align-items: center; justify-content: center; text-align: center;
-      color: #374151; font-size: 16px; font-weight: 700; padding: 14px;
+      position: relative;
+      background: linear-gradient(135deg, #fff5c2 0%, #d4a12a 28%, #8f6210 52%, #f4d168 78%, #9c6e14 100%);
+      padding: 13px;
+      box-shadow: 0 22px 42px rgba(0,0,0,0.42), inset 0 2px 3px rgba(255,255,255,0.65);
+      display: flex; align-items: stretch; justify-content: stretch;
     }
+    .gold-frame-inner {
+      flex: 1; background: linear-gradient(180deg, #f3f4f6 0%, #d1d5db 100%);
+      border: 3px solid #6b4708; box-shadow: inset 0 4px 14px rgba(0,0,0,0.28);
+      display: flex; align-items: center; justify-content: center; text-align: center;
+      color: #374151; font-size: 16px; font-weight: 700; padding: 14px; overflow: hidden;
+    }
+    .gold-frame-inner img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(100%) contrast(1.08); }
     .frame-main { width: 450px; height: 420px; }
     .frame-side-col { display: flex; flex-direction: column; gap: 20px; }
     .frame-small { width: 220px; height: 190px; }
+    .frame-tilt-l { transform: rotate(-2.5deg); }
+    .frame-tilt-r { transform: rotate(2.5deg); }
     .text-hero { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; }
     .inst-name { font-family: 'Poppins', sans-serif; font-size: 26px; font-weight: 800; letter-spacing: 0.08em; line-height: 1.25; }
     .script-word { font-family: 'Great Vibes', cursive; font-size: 74px; line-height: 1; margin: 2px 0; color: #fef9c3; }
@@ -542,17 +603,18 @@ export const SCHOOL_TEMPLATES: SchoolTemplate[] = [
 </head>
 <body>
   <div class="artboard" data-node-id="root">
+    <img class="bg-art" src="../assets/bg-hari-besar-green.jpg" alt="" aria-hidden="true" />
     <div class="content" data-node-id="main-column">
       ${renderLogoPillHtml('brand-logos')}
       <section class="gallery-row" data-node-id="photo-gallery">
         <div class="frame-side-col">
-          <div class="gold-frame frame-small" data-node-id="photo-1">Foto Kegiatan 1</div>
-          <div class="gold-frame frame-small" data-node-id="photo-2">Foto Kegiatan 2</div>
+          <div class="gold-frame frame-small frame-tilt-l" data-node-id="photo-1"><div class="gold-frame-inner">Foto Kegiatan 1</div></div>
+          <div class="gold-frame frame-small frame-tilt-r" data-node-id="photo-2"><div class="gold-frame-inner">Foto Kegiatan 2</div></div>
         </div>
-        <div class="gold-frame frame-main" data-node-id="photo-main">Foto Utama Kegiatan<br/>(Upload di tab Assets)</div>
+        <div class="gold-frame frame-main" data-node-id="photo-main"><div class="gold-frame-inner">Foto Utama Kegiatan<br/>(Upload di tab Assets)</div></div>
         <div class="frame-side-col">
-          <div class="gold-frame frame-small" data-node-id="photo-3">Foto Kegiatan 3</div>
-          <div class="gold-frame frame-small" data-node-id="photo-4">Foto Kegiatan 4</div>
+          <div class="gold-frame frame-small frame-tilt-r" data-node-id="photo-3"><div class="gold-frame-inner">Foto Kegiatan 3</div></div>
+          <div class="gold-frame frame-small frame-tilt-l" data-node-id="photo-4"><div class="gold-frame-inner">Foto Kegiatan 4</div></div>
         </div>
       </section>
 
@@ -606,12 +668,12 @@ export const SCHOOL_TEMPLATES: SchoolTemplate[] = [
     html, body { margin: 0; padding: 0; width: 1080px; height: 1350px; overflow: hidden; font-family: 'Plus Jakarta Sans', sans-serif; }
     .artboard {
       position: relative; width: 1080px; height: 1350px;
-      background: radial-gradient(circle at 50% 35%, #ffffff 42%, #e6f2ec 100%);
+      background: #ffffff;
       padding: 36px 76px 32px; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; color: var(--theme-dark);
     }
-    .corner-wave {
-      position: absolute; bottom: 0; left: 0; right: 0; height: 150px;
-      background: linear-gradient(180deg, transparent 0%, rgba(12,107,71,0.16) 100%); pointer-events: none; z-index: 0;
+    .bg-art {
+      position: absolute; inset: 0; width: 1080px; height: 1350px;
+      object-fit: cover; object-position: center; pointer-events: none; z-index: 0;
     }
     .content { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: space-between; height: 100%; }
     .school-head { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
@@ -637,7 +699,7 @@ export const SCHOOL_TEMPLATES: SchoolTemplate[] = [
 </head>
 <body>
   <div class="artboard" data-node-id="root">
-    <div class="corner-wave" aria-hidden="true"></div>
+    <img class="bg-art" src="../assets/bg-agenda-silk-white.jpg" alt="" aria-hidden="true" />
     <div class="content" data-node-id="main-column">
       ${renderLogoPillHtml('brand-logos')}
       <div class="school-head" data-node-id="school-head">
@@ -666,7 +728,8 @@ export const SCHOOL_TEMPLATES: SchoolTemplate[] = [
           <ul class="agenda-list">
             <li>Tahfidz</li>
             <li>Adzan</li>
-            <li>Memakai Sarung (Pa) &amp; Melipat Mukena (Pi)</li>
+            <li>Memakai Sarung (Pa)</li>
+            <li>Melipat Mukena (Pi)</li>
           </ul>
         </div>
       </section>

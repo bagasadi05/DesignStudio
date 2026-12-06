@@ -23,6 +23,10 @@
       "alIrsyadColor": "assets/logo-al-irsyad-color.png",
       "alIrsyadMono": "assets/logo-al-irsyad-mono.png",
       "minHeightPx": 68
+    },
+    "characterDressCode": {
+      "female": "WAJIB berhijab rapi dan berlengan panjang",
+      "male": "WAJIB memakai baju/seragam berlengan panjang (long sleeves)"
     }
   },
   "palettes": {
